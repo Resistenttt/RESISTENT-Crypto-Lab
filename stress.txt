@@ -1,0 +1,5 @@
+Workers 11
+SHA-256 seconds=185,86 mean=998262 peak=1292974 RSSmax=29507584 gap=0,533 entropy=0,0000000
+SHA-512 seconds=12,38 mean=959813 peak=1290724 RSSmax=30187520 gap=0,533 entropy=0,0000000
+HMAC-SHA512 seconds=12,36 mean=760326 peak=903768 RSSmax=33292288 gap=0,532 entropy=0,0000000
+CSPRNG seconds=12,27 mean=8062352 peak=8167980 RSSmax=34045952 gap=0,528 entropy=8,0000000

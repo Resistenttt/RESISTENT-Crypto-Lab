@@ -1,0 +1,18 @@
+LTC 0 tx 12 tokens undefined
+prices {
+  BTC: 47341,
+  ETH: 1473.87,
+  SOL: 57.73,
+  TRX: 0.27733,
+  BNB: 445.52,
+  LTC: 39.52,
+  POL: 0.062047,
+  DOGE: 0.04808971
+}
+DOGE 52065.93872625 tx 12 tokens undefined
+BTC 0 tx 15 tokens undefined
+TRX 773999.840182 tx 15 tokens 10
+BNB 18149588.572364322029505734 tx undefined tokens undefined
+POL 26099.646231781994148787 tx undefined tokens undefined
+SOL 0.000000001 tx 6 tokens undefined
+ETH 12642.98729139526481602 tx 10 tokens undefined

@@ -1,0 +1,15 @@
+node_modules/
+.cache/
+app/
+dist/
+*.exe
+*.zip
+*.csv
+*.xlsx
+*.log
+.env*
+*.pem
+*.key
+CryptoLab*Data/
+session.json
+experiment.json

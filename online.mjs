@@ -1,0 +1,3 @@
+import {inspect,prices} from './network.mjs'
+let a={BTC:'1BoatSLRHtKNngkdXEeobR76b53LETtpyT',ETH:'0x000000000000000000000000000000000000dead',SOL:'11111111111111111111111111111111',TRX:'T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb',BNB:'0x000000000000000000000000000000000000dead',LTC:'LQnaaUVjhTVTdMEF5Qn3zHHLXXb1u9dwjy',POL:'0x000000000000000000000000000000000000dead',DOGE:'D76H12XESEqgennZYWMYs8kueMVZCwQNm3'}
+await Promise.all([prices().then(p=>console.log('prices',p)).catch(()=>console.log('prices failed')),...Object.entries(a).map(async([k,v])=>{try{let r=await inspect(k,v);console.log(k,r.balance,'tx',r.rows?.length,'tokens',r.tokens?.length)}catch(e){console.log(k,e.message);process.exitCode=1}})])
